@@ -1,7 +1,6 @@
 ## Library list
 
 - **Base** - Framework base for all other libraries.
-- **Angles** - Extended **Vector** functionality with methods for euler angles manipulation in 2D and 3D space.
 - **Data** - Functions for working with raw data (bytes).
 - **Files** - Functions for file and path manipulations.
 - **Formatting** - Functions for helping with string formatting.
@@ -9,14 +8,11 @@
 - **IO** - Implementations of Qt-styled data streams and IO devices.
 - **JSON** - [JavaScript Object Notation](https://www.json.org/) text tokenizer.
 - **MarkovChain** - Simplistic [Markov Chain](https://en.wikipedia.org/wiki/Markov_chain) implementation of any kind of type.
-- **Math** - Functions and algorithms for specific calculations.
-- **Matrix** - Fixed-size grid of a certain number type used primarily for rotation manipulation in 2D and 3D space.
+- **Math** - Functions and algorithms for specific calculations, including own structures for spatial operations (mostly 2D and 3D): fixed-size **vectors**, euler **angles**, fixed-size **matrices**, **quaternions** for axis-angle rotation.
 - **Parser** - Simplistic text parser and tokenizer.
-- **Quaternion** - Axis-angle representation as rotation in 3D space.
 - **Strings** - Functions for string manipulations.
 - **Types** - Various custom class types.
 - **Variant** - Values of predefined dynamic types that support expansion with custom types.
-- **Vector** - Fixed-size array of a certain number type used primarily for position manipulation in 2D and 3D space.
 
 ## Customizable macros
 
