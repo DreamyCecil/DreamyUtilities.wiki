@@ -1,18 +1,12 @@
 ## Library list
 
-- **Base** - Framework base for all other libraries.
-- **Data** - Functions for working with raw data (bytes).
-- **Files** - Functions for file and path manipulations.
-- **Formatting** - Functions for helping with string formatting.
+- **Data** - Functions for working with raw byte data.
 - **Hashing** - Different cryptographic algorithms and hash value generators.
-- **IO** - Implementations of Qt-styled data streams and IO devices.
-- **JSON** - [JavaScript Object Notation](https://www.json.org/) text tokenizer.
+- **IO** - Various functionality for Input & Output, including implementations of Qt-styled data streams and IO devices.
 - **MarkovChain** - Simplistic [Markov Chain](https://en.wikipedia.org/wiki/Markov_chain) implementation of any kind of type.
 - **Math** - Functions and algorithms for specific calculations, including own structures for spatial operations (mostly 2D and 3D): fixed-size **vectors**, euler **angles**, fixed-size **matrices**, **quaternions** for axis-angle rotation.
-- **Parser** - Simplistic text parser and tokenizer.
-- **Strings** - Functions for string manipulations.
-- **Types** - Various custom class types.
-- **Variant** - Values of predefined dynamic types that support expansion with custom types.
+- **Parser** - Simplistic parsing and tokenization of text, including [JavaScript Object Notation](https://www.json.org/).
+- **Types** - Various custom class types, including byte arrays, strings, variants etc.
 
 ## Customizable macros
 
